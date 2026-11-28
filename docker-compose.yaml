@@ -23,6 +23,6 @@ services:
     restart: unless-stopped
     env_file:
       - ../.env
-    command: tunnel --no-autoupdate run --token ${TUNNEL_TOKEN}
+    command: tunnel --no-autoupdate run #--token ${TUNNEL_TOKEN}
     networks:
       - awesomesauce

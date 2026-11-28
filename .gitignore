@@ -2,3 +2,4 @@
 .env2
 resources/minecraft_*
 resources/*
+resources
