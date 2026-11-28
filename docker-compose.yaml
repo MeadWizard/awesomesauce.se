@@ -22,7 +22,7 @@ services:
     image: cloudflare/cloudflared
     restart: unless-stopped
     env_file:
-      - .env
+      - ../.env
     command: tunnel --no-autoupdate run --token ${TUNNEL_TOKEN}
     networks:
       - awesomesauce

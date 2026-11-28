@@ -114,7 +114,6 @@ h6{
     color: beige;
 }
 img{
-    width: 55%;
 
     @media (hover: none) {    
         margin-left: 9%;
